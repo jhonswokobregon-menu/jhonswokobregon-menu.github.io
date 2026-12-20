@@ -1,0 +1,6 @@
+{
+  "name": "Jhon's Wok — Menú Interactivo",
+  "description": "Menú interactivo oficial de Jhon's Wok China Express en Ciudad Obregón. Consulta combos, platillos, bases y litros, llama o pide por WhatsApp al 644 407 6970 y ubica el restaurante en Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
